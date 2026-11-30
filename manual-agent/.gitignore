@@ -1,0 +1,21 @@
+# Секрети
+.env
+*.env
+
+# Віртуальні середовища
+.venv/
+venv/
+env/
+
+# Кеш Python та тестів
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Налаштування IDE
+.idea/
+.vscode/
+
+# Тимчасові файли ОС та звіти
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+# Секрети та змінні середовища
+.env
+*.env
+
+# Віртуальні середовища
+.venv/
+venv/
+
+# Кеші Python та тестів
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Службові файли IDE та агента
+.idea/
+.vscode/
+.google-agents-cli/
+.DS_Store
