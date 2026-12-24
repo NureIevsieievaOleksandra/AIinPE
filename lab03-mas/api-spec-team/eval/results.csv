@@ -1,0 +1,11 @@
+id,system,endpoints,format_issues,completeness,error_cases,sec_issues,sec_categories,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,4,0,4,5,4,4,3,max_drafts,12,18409,23.57
+R1,solo,4,0,4,4,3,3,1,single call,1,1599,3.89
+R2,team,4,0,4,5,4,4,3,max_drafts,12,20404,31.94
+R2,solo,6,0,4,5,3,3,1,single call,1,1813,4.12
+R3,team,4,0,3,4,3,3,3,max_drafts,12,19602,39.11
+R3,solo,6,0,4,5,4,4,1,single call,1,1900,6.04
+R4,team,5,0,4,4,4,4,3,max_drafts,12,20231,27.92
+R4,solo,5,0,4,5,3,3,1,single call,1,1904,4.05
+R5,team,4,0,4,4,3,3,3,max_drafts,12,18567,22.57
+R5,solo,4,0,4,3,3,3,1,single call,1,1420,5.81
