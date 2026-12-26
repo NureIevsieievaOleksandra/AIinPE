@@ -1,0 +1,12 @@
+[
+  {
+    "model": "all-MiniLM-L6-v2",
+    "chunks": 121,
+    "idx_time_s": 1.59,
+    "hit_at_4": 0.8,
+    "mrr": 0.617,
+    "max_in_scope": 0.48,
+    "min_out_of_scope": 0.512,
+    "gap": 0.032
+  }
+]
